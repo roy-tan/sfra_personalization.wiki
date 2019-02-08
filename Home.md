@@ -1,4 +1,4 @@
-![](https://github.com/roy-tan/sfra_personalization/wiki/overview.png)
+![](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/overview.png)
 
 ## Configuration
 ### Site Preferences Metadata
