@@ -1,0 +1,23 @@
+![](https://github.com/roy-tan/sfra_personalization/wiki/overview.png)
+
+## Configuration
+### Site Preferences Metadata
+1. From Administration >  Site Development >  Import & Export, upload [personalization.xml](https://github.com/roy-tan/sfra_personalization/meta/personalization.xml) 
+2. Import personalization.xml
+3. Under Merchant Tools > Site Preferences, for personalization field, enter the category ids for personalization
+
+### Customer Groups
+Create the dynamic customer group for each category ids for personalization based on below example
+![](https://github.com/roy-tan/sfra_personalization/wiki/sessionCustomAttribute.png)
+
+### Content Slots
+Create content slots on home page for the customer groups for personalization
+
+## Extending to other pages besides home page
+Currently the personalization works only on home page as the following is called in cartridge/controllers/Home.js:
+`    var personlization = require('*/cartridge/scripts/helpers/personalization'); 
+    personlization.processClickStream();`
+
+This can be extended to other pages by including the above helper method in respective controller classes
+ 
+
