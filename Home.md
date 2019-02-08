@@ -10,7 +10,7 @@
 
 ### Customer Groups
 Create the dynamic customer group for each category ids for personalization based on below example
-![](https://github.com/roy-tan/sfra_personalization/wiki/sessionCustomAttribute.png)
+![](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/sessionCustomAttribute.png)
 
 ### Content Slots
 Create content slots on home page for the customer groups for personalization
