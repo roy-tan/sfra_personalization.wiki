@@ -17,6 +17,7 @@ Create content slots on home page for the customer groups for personalization
 
 ## Extending to other pages besides home page
 Currently the personalization works only on home page as the following is called in cartridge/controllers/Home.js:
+
 `    var personlization = require('*/cartridge/scripts/helpers/personalization'); 
     personlization.processClickStream();`
 
