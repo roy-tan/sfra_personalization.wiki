@@ -9,7 +9,7 @@
 3. Under Merchant Tools > Site Preferences, for personalization field, enter the category ids for personalization
 
 ### Customer Groups
-Create the dynamic customer group for each category ids for personalization based on below example
+Create the dynamic customer group for each category id for personalization based on below example
 ![](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/sessionCustomAttribute.png)
 
 ### Content Slots
