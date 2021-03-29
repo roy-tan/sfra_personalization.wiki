@@ -1,8 +1,7 @@
-## Content Slots
-![](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/overview.png)
 ## Page Designer
 
-
+## Content Slots
+![](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/overview.png)
 [Demonstration Video](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/sfra_personalization.mp4)
 
 ## Configuration
