@@ -2,7 +2,7 @@
 ![](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/SFRA%20Content%20Personalization%20-%20Page%20Designer.png)
 ## Content Slots
 ![](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/overview.png)
-[Demonstration Video](https://github.com/roy-tan/sfra_personalization/blob/master/wiki/sfra_personalization.mp4)
+[![Demonstration Video](https://img.youtube.com/vi/LCAnFOfH33A/0.jpg)](https://www.youtube.com/watch?v=LCAnFOfH33A)
 
 ## Configuration
 ### Site Preferences Metadata
